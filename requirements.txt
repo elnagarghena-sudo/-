@@ -1,0 +1,8 @@
+streamlit
+requests
+chromadb
+sentence-transformers
+langchain-text-splitters
+pytesseract
+pdf2image
+numpy
